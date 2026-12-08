@@ -1,0 +1,94 @@
+body {
+  background-color: #F5EBDD;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: rgb(75, 49, 22);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.redes {
+  width: 50px;
+  height: 50px;
+}
+
+.yt {
+  width: 70px;
+  height: 50px;
+}
+
+.flecha {
+  width: 30px;
+  height: 40px;
+}
+
+.logo {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+}
+
+nav {
+  background-color: #3E2A1A;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+  padding: 5px;
+}
+.regreso { 
+justify-content: left;
+align-items: center;
+
+}
+footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+h1 {
+  color: #f1bc91;
+  font-size: 48px;
+  text-align: center;
+  text-decoration: underline;
+  background-color: #8d5707;
+  padding: 15px;
+}
+
+h2 {
+  font-size: 32px;
+  text-decoration: underline;
+}
+
+.brown {
+  color: #6B4423;
+  text-align: center;
+}
+
+.lightbrown {
+  color: #A97C50;
+  text-align: center;
+}
+
+li {
+  color: #3E2A1A;
+  font-size: 18px;
+  text-align: justify;
+}
+
+p {
+  color: #6B4423;
+  font-size: 16px;
+  text-align: left;
+}
+
+img {
+  width: 360px;
+  height: 240px;
+}
